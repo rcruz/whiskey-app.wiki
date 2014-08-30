@@ -3,6 +3,7 @@ API:
 * [Express](http://expressjs.com) - HTTP server
 * [LoopBack](http://loopback.io) - Express Wrapper
 * [MySQL](http://www.mysql.com/downloads) - Relational DB
+* [MongoDB](http://www.mongodb.org/) - NoSQL DB for large files
 
 API Test:
 * [Mocha](http://visionmedia.github.io/mocha) - Test runner
