@@ -1,7 +1,6 @@
 API:
 * [Node](http://nodejs.org) - JS platform
 * [Express](http://expressjs.com) - HTTP server
-* [LoopBack](http://loopback.io) - Express Wrapper
 * [MySQL](http://www.mysql.com/downloads) - Relational DB
 * [MongoDB](http://www.mongodb.org/) - NoSQL DB for large files
 
