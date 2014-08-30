@@ -1,13 +1,13 @@
-
 API:
-* [Node](http://nodejs.org)
-* [Express](http://expressjs.com)
+* [Node](http://nodejs.org) - JS platform
+* [Express](http://expressjs.com) - HTTP server
+* [MySQL](http://www.mysql.com/downloads) - Relational DB
 
 API Test:
-* [Mocha](http://visionmedia.github.io/mocha)
-* [Sinon](http://sinonjs.org)
-* [Supertest](http://github.com/visionmedia/supertest)
-* [Chai](http://chaijs.com)
+* [Mocha](http://visionmedia.github.io/mocha) - Test runner
+* [Sinon](http://sinonjs.org) - Mock framework
+* [Supertest](http://github.com/visionmedia/supertest) - Express tester
+* [Chai](http://chaijs.com) - BDD Assert framework
 
 App:
 * TBD
