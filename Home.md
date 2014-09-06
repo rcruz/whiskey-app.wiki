@@ -5,3 +5,9 @@ Welcome to the whiskey-app wiki!
 * [[Tech Stack]]
 * [[API Routes]]
 
+### Dev Environment
+* Requires [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/)
+* Clone the repo
+* Run `vagrant up` to download and set up virtual machine
+* Run `vagrant ssh` to gain shell access to the virtual machine
+* Run `grunt test` in the `api` folder to run unit tests
