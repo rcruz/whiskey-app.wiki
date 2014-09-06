@@ -11,3 +11,8 @@ Welcome to the whiskey-app wiki!
 * Run `vagrant up` to download and set up virtual machine
 * Run `vagrant ssh` to gain shell access to the virtual machine
 * Run `grunt test` in the `api` folder to run unit tests
+
+### Accounts
+
+* Domain - [namecheap.com](http://namecheap.com)
+ * rowellcruz / @zomgbest:password
