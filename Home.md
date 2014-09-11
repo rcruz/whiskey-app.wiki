@@ -4,6 +4,7 @@ Welcome to the whiskey-app wiki!
 
 * [[Tech Stack]]
 * [[API Routes]]
+* [[Source Code Structure]]
 
 ### Dev Environment
 * Requires [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and [Vagrant](https://www.vagrantup.com/)
