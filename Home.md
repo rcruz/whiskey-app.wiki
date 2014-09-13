@@ -29,6 +29,8 @@ If this happens, download the box manually at [https://www.dropbox.com/s/lfuwol4
 
 Then run `vagrant add precise-32 /path/to/precise32-node.tar.gz`. You can now run `vagrant up`
 
+**Gotcha again** This box may be corrupt or the provisioning may need updating. Vagrant provision hangs at installing mysql
+
 ### Accounts
 
 * Domain - [namecheap.com](http://namecheap.com)
