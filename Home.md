@@ -13,6 +13,22 @@ Welcome to the whiskey-app wiki!
 * Run `vagrant ssh` to gain shell access to the virtual machine
 * Run `grunt test` in the `api` folder to run unit tests
 
+#### Gotchas
+The Vagrantfile specifies `config.vm.box_url = "https://www.dropbox.com/s/lfuwol4cpgtbtsx/precise32-node"`. However, depending on your vagrant version, you may get an error:
+```
+==> default: Adding box 'precise32-node' (v0) for provider: virtualbox
+    default: Downloading: https://www.dropbox.com/s/lfuwol4cpgtbtsx/precise32-node
+The box failed to unpackage properly. Please verify that the box
+file you're trying to add is not corrupted and try again. The
+output from attempting to unpackage (if any):
+
+bsdtar: Error opening archive: Unrecognized archive format
+```
+
+If this happens, download the box manually at [https://www.dropbox.com/s/lfuwol4cpgtbtsx/precise32-node](https://www.dropbox.com/s/lfuwol4cpgtbtsx/precise32-node) and append `tar.gz`.
+
+Then run `vagrant add precise-32 /path/to/precise32-node.tar.gz`. You can now run `vagrant up`
+
 ### Accounts
 
 * Domain - [namecheap.com](http://namecheap.com)
