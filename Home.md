@@ -43,7 +43,7 @@ Time tracker in [Google Docs](https://docs.google.com/spreadsheets/d/1KFJLsaX6U6
   * Fill out these fields:
   * **Date:** use =TODAY() for tracking time today
   * **Name** self-explanatory
-  * **Task** point form, and link to a branch / issue / pull request if necessary
+  * **Task** point form use `ctrl+enter` or `alt+enter` to make line breaks, and link to a branch / issue / pull request if necessary
   * **Est Time In Hours**
 
 **Cleanup:** Be it bi-weekly or monthly, we could extract individual time sheets using Google Spreadsheet's Data Sort.
