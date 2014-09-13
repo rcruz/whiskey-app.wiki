@@ -19,6 +19,8 @@ Welcome to the whiskey-app wiki!
  * rowellcruz / @zomgbest:password
 
 ### Time Tracking
+
+Time tracker in [Google Docs](https://docs.google.com/spreadsheets/d/1KFJLsaX6U6Uj8c50HNgkfofsRnYfgDVGzryleGxIWYo/edit?usp=sharing)
 * Create a new row above row 2
   * Fill out these fields:
   * **Date:** use =TODAY() for tracking time today
