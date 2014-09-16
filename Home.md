@@ -33,6 +33,8 @@ Then run `vagrant add precise-32 /path/to/precise32-node.tar.gz`. You can now ru
 
 ### Accounts
 
+* Dev environment mysql server
+ * password: strongpw
 * Domain - [namecheap.com](http://namecheap.com)
  * rowellcruz / @zomgbest:password
 
