@@ -13,6 +13,8 @@ Welcome to the whiskey-app wiki!
 * Run `vagrant ssh` to gain shell access to the virtual machine
 * Run `grunt test` in the `api` folder to run unit tests
 
+**note** don't `npm install` from the host. 
+
 #### Gotchas
 The Vagrantfile specifies `config.vm.box_url = "https://www.dropbox.com/s/lfuwol4cpgtbtsx/precise32-node"`. However, depending on your vagrant version, you may get an error:
 ```
