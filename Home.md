@@ -41,7 +41,7 @@ Then run `vagrant add precise-32 /path/to/precise32-node.tar.gz`. You can now ru
 ### Time Tracking
 
 Time tracker in [Google Docs](https://docs.google.com/spreadsheets/d/1KFJLsaX6U6Uj8c50HNgkfofsRnYfgDVGzryleGxIWYo/edit?usp=sharing)
-* Create a new row above row 2
+* Create a new row
   * Fill out these fields:
   * **Date:** use =TODAY() for tracking time today
   * **Name** self-explanatory
