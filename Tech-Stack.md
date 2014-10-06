@@ -1,6 +1,7 @@
 API:
 * [Node](http://nodejs.org) - JS platform
 * [Express 4.x](http://expressjs.com) - HTTP server
+* [Passport](http://passportjs.org/) - Basic Authentication
 * [MySQL](http://www.mysql.com/downloads) - Relational DB
 * [MongoDB](http://www.mongodb.org/) - NoSQL DB for large files
 
