@@ -3,7 +3,7 @@
 ### Overall approach
 
 * The approach taken was to build the REST API while separating out the concerns into different modules. 
-* The project structure is intended to be easy-to-follow for any web developer even if they have not built any node-based servers before.
+* The project structure is intended to be easy-to-follow for any web developer even if they have not built any node-based servers before. [More on structure](Source-Code-Structure)
 * The project makes use of Vagrant to create a consistent dev environment, regardless of the developer's machine. This also allows for fast setup of environment for anyone who wishes to contribute.
 * The stack involves a MySQL server, exposed to a REST API using Node.js and Express. 
  * The reason for the MySQL server is simulate the experience building a REST API for a client which already has a MySQL database in place.
@@ -23,3 +23,6 @@
 * Unit test coverage report (approx 3 hours)
 * Continuous Integration, maybe via [Travis CI](https://travis-ci.org) (unknown time, need to research still)
 * Node process manager to ensure the server keeps running. Like [forever](https://github.com/nodejitsu/forever) (approx 2 hours)
+
+### Complete Documentation
+* [Wiki Homepage](https://github.com/rcruz/whiskey-app/wiki)
