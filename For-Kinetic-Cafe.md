@@ -28,7 +28,7 @@
 * Node process manager to ensure the server keeps running. Like [forever](https://github.com/nodejitsu/forever) (approx 2 hours)
 * SSL certificates (after buying a cert, approx 4 hours)
 
-## API Endpoints 
+### API Endpoints 
 * Please use a REST API explorer for these endpoints:
  * http://api.whiskeyround.com/1/users
  * http://api.whiskeyround.com/1/drinks
