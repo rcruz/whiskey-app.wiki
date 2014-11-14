@@ -31,8 +31,6 @@ Welcome to the whiskey-app wiki!
 
 * Dev environment mysql server
  * password: strongpw
-* Domain - [namecheap.com](http://namecheap.com)
- * rowellcruz / @zomgbest:password
 
 ### Time Tracking
 
