@@ -16,6 +16,13 @@ Welcome to the whiskey-app wiki!
 
 **Note: Do not `npm install` from the host. It will mess up your modules.**
 
+### Deploy Instructions
+
+* Install git
+* Install node
+* Clone this repo
+* Run `provision.sh`
+
 ### Branch Conventions
 * Topic branches have the format: `feature/username-my-branch`
 * Pull requests from topic branches are merged into master (for now)
