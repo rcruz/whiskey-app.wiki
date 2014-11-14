@@ -9,6 +9,7 @@
  * The reason for the MySQL server is simulate the experience building a REST API for a client which already has a MySQL database in place.
  * [More details about the stack](Tech-Stack)
 * Most of the code in the project is written by me, but the Drink model, route, and test is a contribution of a friend of mine, [conradmuan](https://github.com/conradmuan).
+* Please use a REST API explorer such as (Postman)[http://www.getpostman.com] to see the existing data to get an idea of the fields of each routes
 
 ### Completed features
 
@@ -20,6 +21,8 @@
 
 ### Future Improvements
 
+* REST API parameter validation (approx 4 hours)
+* Complete API documentation for each route (approx 4 hours)
 * Unit test coverage report (approx 3 hours)
 * Continuous Integration, maybe via [Travis CI](https://travis-ci.org) (unknown time, need to research still)
 * Node process manager to ensure the server keeps running. Like [forever](https://github.com/nodejitsu/forever) (approx 2 hours)
