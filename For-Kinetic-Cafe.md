@@ -26,6 +26,7 @@
 * Unit test coverage report (approx 3 hours)
 * Continuous Integration, maybe via [Travis CI](https://travis-ci.org) (unknown time, need to research still)
 * Node process manager to ensure the server keeps running. Like [forever](https://github.com/nodejitsu/forever) (approx 2 hours)
+* SSL certificates (after buying a cert, approx 4 hours)
 
 ### Complete Documentation
 * [Wiki Homepage](https://github.com/rcruz/whiskey-app/wiki)
