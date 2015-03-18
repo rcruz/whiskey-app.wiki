@@ -5,6 +5,7 @@ Welcome to the whiskey-app wiki!
 * [[Tech Stack]]
 * [[API Routes]]
 * [[Source Code Structure]]
+* [[User Permissions]]
 * [[Article Storage]]
 
 ### Dev Environment
